@@ -1,0 +1,24 @@
+kind: HTTPScaledObject
+apiVersion: http.keda.sh/v1alpha1
+metadata:
+  name: epic-mcnulty-b8779b8624-scaler
+  namespace: apps-dev
+spec:
+  hosts:
+    - cc1fbde45ead-in-south-01.mayson.dev
+  pathPrefixes:
+    - /ap-northeast-2-backstractelb-26978b-coll-90811c5bf2894dd7ab9ab1260278fa3f/ # e.g. /infallible-naveen-... epic-mcnulty-b8779b8624/
+  scaleTargetRef:
+    name: epic-mcnulty-b8779b8624-depl
+    kind: Deployment
+    apiVersion: apps/v1
+    service: epic-mcnulty-b8779b8624-srv # e.g. coll-8a2a...-srv
+    port: 80
+  replicas:
+    min: 0
+    max: 10
+  scaledownPeriod: 604800 #inseconds
+  scalingMetric:
+    requestRate:
+      targetValue: 100
+      window: 1m

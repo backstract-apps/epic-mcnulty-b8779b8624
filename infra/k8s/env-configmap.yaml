@@ -1,0 +1,42 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-90811c5bf2894dd7ab9ab1260278fa3f-deployment-3f2ec766-2976-4987-8a31-abaa0c133312
+  namespace: apps-dev
+data:
+    AUTH_P_ENABLED_METHODS: "PASS,SSO_GOOGLE"
+    AUTH_P_EXISTING_DB: "true"
+    AUTH_P_TABLE_NAME: "users"
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "fkQxXZP3iXZBvhhuaqHtJqTisFIcOgc51Hs0UeW9aZE="
+    AUTH_P_TOKEN_EXPIRY: "86400"
+    AUTH_P_TABLE_OPTIONS: ""
+    RATE_LIMITER_CAPACITY: "2000"
+    RATE_LIMITER_REFILL_RATE: "600"
+    RATE_LIMITER_EXEMPTED_PATH: "GET/notes/,GET/users/,GET/users/id/,GET/notes/id/,POST/notes/,PUT/notes/id/,DELETE/notes/id/,GET/platform_auth_package/mayson/sso/auth/login/google,POST/users/,PUT/users/id/,DELETE/users/id/,POST/platform_auth_package/mayson/auth/user/login,POST/platform_auth_package/mayson/auth/user/register,GET/platform_auth_package/mayson/sso/auth/callback/,GET/platform_auth_package/mayson/sso/auth/me"
+    REQUEST_ID_TYPE: "uuid"
+    REQUEST_ID_HEADER_NAME: "X-Request-ID"
+    REQUEST_ID_CUSTOM_PROFILE: '{"prefix":"test3547680985i68459796869_","suffix":"","format":"uuid"}'
+    REQUEST_LOG_METHOD: "True"
+    REQUEST_LOG_STATUS: "True"
+    REQUEST_LOG_HEADERS: "True"
+    REQUEST_LOG_BODY: "True"
+    REQUEST_LOG_URL: "True"
+    REQUEST_LOG_RESPONSE_TIME: "True"
+    REQUEST_LOG_QUERY_PARAMS: "True"
+    REQUEST_LOG_FORMAT: "Minimal"
+    SECURITY_HEADERS_FORCE_HTTPS: "False"
+    SECURITY_HEADERS_TRUSTED_HOST: "False"
+    SECURITY_HEADERS_STRICT_TRANSPORT_SECURITY: "True"
+    SECURITY_HEADERS_X_FRAME_OPTIONS: "True"
+    SECURITY_HEADERS_X_CONTENT_TYPE_OPTIONS: "True"
+    SECURITY_HEADERS_CONTENT_SECURITY_POLICY: "True"
+    SECURITY_HEADERS_REFERER_POLICY: "True"
+    SECURITY_HEADERS_TRUSTED_HOST_LIST: ""
+    SECURITY_HEADERS_HSTS_VALUE: 'max-age=31536000; includeSubDomains'
+    SECURITY_HEADERS_X_FRAME_OPTIONS_VALUE: "DENY"
+    SECURITY_HEADERS_X_CONTENT_TYPE_OPTIONS_VALUE: "nosniff"
+    SECURITY_HEADERS_CSP_VALUE: "default-src 'self'"
+    SECURITY_HEADERS_REFERER_POLICY_VALUE: "strict-origin-when-cross-origin"
